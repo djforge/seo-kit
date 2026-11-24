@@ -1,0 +1,14 @@
+{
+  "name": "seo-kit",
+  "owner": {
+    "name": "Jordan Chavis"
+  },
+  "plugins": [
+    {
+      "name": "seo-kit",
+      "source": "./plugins/seo-kit",
+      "description": "SEO and AEO content pipeline: research, brief, draft, review, polish, fact-check, finalize. Never publishes."
+    }
+  ],
+  "description": "SEO and AEO content tools for Claude Code."
+}

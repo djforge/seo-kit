@@ -1,0 +1,9 @@
+.DS_Store
+# Per-site working files: never commit these to the plugin repo
+/pipeline.config.yml
+/context/
+/runs/
+/outputs/
+.claude/settings.local.json
+.env
+.env.*

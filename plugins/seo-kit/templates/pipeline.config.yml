@@ -1,0 +1,46 @@
+# pipeline.config.yml
+# Fill this in once. Every agent reads it. Replace each [[FILL IN]].
+
+brand:
+  name: "[[FILL IN]]"           # how the brand is written in copy
+  company: "[[FILL IN]]"         # legal or corporate name, if different
+  products:                          # product names as used in copy
+    - "[[FILL IN]]"             # your own domain(s). Add vendor docs you cite, for example support.google.com
+
+country: US                          # market for volume and SERP pulls (ISO code)
+language: en
+
+site:
+  domain: "[[FILL IN]]"            # primary domain, for example example.com
+  sitemaps: []                       # filled in by /seo-kit:start
+  inventory: context/site-inventory.csv
+  content_sections: []               # URL sections that hold articles, for example [blog, learn]
+  exclude_sections: []               # sections to ignore in content reads, for example [careers, legal]
+
+seo:
+  title_suffix: ""                   # for example " | Brand". Empty means no suffix.
+
+# Official sources of truth. Claims about these companies are verified
+# against these domains only.
+official_sources:
+  own:
+    - "[[FILL IN]]"             # your own domain(s). Add vendor docs you cite, for example support.google.com
+  competitors: []                    # optional. Each entry: {name: Competitor, domains: [competitor.com]}
+
+# Files the agents must read. Paths are relative to the project root.
+context:
+  product_marketing: context/product-marketing.md
+  brand_voice: context/brand-voice.md
+
+# Data sources. Leave all false for web-search-only mode (tier 0).
+# Credentials are NEVER stored here. Use environment variables.
+data:
+  dataforseo: false                  # needs DATAFORSEO_USERNAME / DATAFORSEO_PASSWORD
+  ahrefs: false                       # Ahrefs MCP connected
+  search_console: false               # SEOgets or another Search Console connector
+  search_console_property: ""   # exact property id from SEOgets list_sites
+  ai_visibility: false               # Peec, Profound, Ahrefs Brand Radar or similar tracker
+
+pipeline:
+  max_parallel_topics: 3
+  budget_usd: null                   # soft cap on paid API spend per command; null = no cap

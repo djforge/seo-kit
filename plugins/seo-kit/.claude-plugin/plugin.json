@@ -1,0 +1,10 @@
+{
+  "name": "seo-kit",
+  "version": "0.1.0",
+  "description": "An SEO and AEO content pipeline for Claude Code: research, brief, draft, review, polish, fact-check and finalize articles, plus refresh detection, quarterly strategy and performance updates. Works with web search alone and gets stronger with Ahrefs, DataForSEO and Search Console.",
+  "author": { "name": "Jordan Chavis" },
+  "homepage": "https://github.com/djforge/seo-kit",
+  "repository": "https://github.com/djforge/seo-kit",
+  "license": "MIT",
+  "keywords": ["seo", "aeo", "content", "research", "fact-check", "ahrefs", "search-console"]
+}
